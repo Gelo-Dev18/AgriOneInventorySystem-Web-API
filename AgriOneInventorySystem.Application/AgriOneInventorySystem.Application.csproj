@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="12.5.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity" Version="2.3.13" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AgriOneInventorySystem.Domain\AgriOneInventorySystem.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Features\Users\Commands\CreateUsers\" />
+    <Folder Include="Features\Users\Commands\DeleteUsers\" />
+    <Folder Include="Features\Users\Commands\UpdateUsers\" />
+    <Folder Include="Features\Users\Queries\GetUsers\" />
+    <Folder Include="Features\Users\Queries\GetUsersById\" />
+    <Folder Include="Features\Users\Queries\SearchUsers\" />
+  </ItemGroup>
+
+</Project>
